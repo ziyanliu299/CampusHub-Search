@@ -27,6 +27,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests(auth -> auth
                         // public
                         .requestMatchers("/auth/**").permitAll()
+                        .requestMatchers("/api/search/**").permitAll() //先把权限放开进行测试
                         .requestMatchers("/error").permitAll()
 
                         // admin APIs
